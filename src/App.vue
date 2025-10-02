@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router'
-import HelloWorld from './components/HelloWorld.vue'
+import TutorialsList from './components/TutorialsList.vue'
 </script>
 
 <template>
@@ -8,11 +8,12 @@ import HelloWorld from './components/HelloWorld.vue'
     <img alt="Vue logo" class="logo" src="@/assets/logo.svg" width="125" height="125" />
 
     <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-
+      <TutorialsList msg="Tutorial" />
+      <h1 class="text-4xl font-bold text-blue-600">Vue + TS Tutorial</h1>
       <nav>
-        <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
+        <RouterLink to="/">Tutorials</RouterLink>
+        <RouterLink to="/tutorials/:id">Tutorial Details</RouterLink>
+        <RouterLink to="/add">Add Tutorial</RouterLink>
       </nav>
     </div>
   </header>

@@ -1,6 +1,6 @@
 <template>
-  <div class="about">
-    <h1>This is an about page</h1>
+  <div class="tutorial-details">
+    <h1>This is a tutorial details page</h1>
   </div>
 </template>
 
